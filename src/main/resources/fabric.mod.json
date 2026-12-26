@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "playerhearts",
+	"version": "${version}",
+	"name": "Player Hearts",
+	"description": "Client-side mod that renders vanilla heart icons (including absorption hearts) above players.",
+	"authors": [
+		"PlayerHearts"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/playerhearts/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.playerhearts.PlayerHeartsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "playerhearts.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

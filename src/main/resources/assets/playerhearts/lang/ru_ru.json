@@ -1,0 +1,9 @@
+{
+  "key.category.playerhearts.main": "Player Hearts",
+  "key.playerhearts.toggle": "Показать/скрыть сердечки над игроками",
+  "message.playerhearts.enabled": "Сердечки над игроками: ВКЛ",
+  "message.playerhearts.disabled": "Сердечки над игроками: ВЫКЛ",
+  "message.playerhearts.reloaded": "Конфиг Player Hearts перезагружен.",
+  "message.playerhearts.updated": "Параметр %s = %s",
+  "message.playerhearts.status": "PlayerHearts: enabled=%s, showSelf=%s, showWhenSneaking=%s, showEmptyHearts=%s, showAbsorption=%s, seeThrough=%s, fullBright=%s, maxDistance=%s, scale=%s, yOffset=%s, heartsPerRow=%s"
+}

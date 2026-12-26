@@ -1,0 +1,9 @@
+{
+  "key.category.playerhearts.main": "Player Hearts",
+  "key.playerhearts.toggle": "Toggle hearts above players",
+  "message.playerhearts.enabled": "Player hearts: ON",
+  "message.playerhearts.disabled": "Player hearts: OFF",
+  "message.playerhearts.reloaded": "Player hearts config reloaded.",
+  "message.playerhearts.updated": "Set %s = %s",
+  "message.playerhearts.status": "PlayerHearts: enabled=%s, showSelf=%s, showWhenSneaking=%s, showEmptyHearts=%s, showAbsorption=%s, seeThrough=%s, fullBright=%s, maxDistance=%s, scale=%s, yOffset=%s, heartsPerRow=%s"
+}
